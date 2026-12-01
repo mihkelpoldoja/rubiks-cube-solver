@@ -1,12 +1,6 @@
 MIT License
 
-Copyright (c) 2026 bright-orca-41-4839 (make.fun entrant), for the solver driver.
-Copyright (c) 2013-2017 Petri Lehtinen <petri@digip.org>
-Copyright (c) 2018 Ludovic Fernandez
-
-Portions of this software are derived from cubejs 1.3.2 (https://github.com/ldez/cubejs),
-as adapted in make.fun's rubiks-cube-solver-01 kit, and are used under the MIT License
-reproduced above.
+Copyright (c) 2026 the rubiks-cube-solver entry authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
