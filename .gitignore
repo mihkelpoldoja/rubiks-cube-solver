@@ -1,0 +1,6 @@
+﻿node_modules/
+out*/
+t[0-9]/
+s*/
+scores/
+*.tar.gz
